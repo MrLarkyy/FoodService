@@ -1,7 +1,7 @@
 plugins {
     kotlin("jvm") version "2.3.0"
     kotlin("plugin.serialization") version "2.3.0"
-    id("com.gradleup.shadow") version "9.3.1"
+    id("com.gradleup.shadow") version "9.3.2"
     id("org.graalvm.buildtools.native") version "0.11.3"
     id("co.uzzu.dotenv.gradle") version "4.0.0"
     application
