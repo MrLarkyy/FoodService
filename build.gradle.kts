@@ -22,7 +22,7 @@ val exposedVersion = "0.61.0"
 
 dependencies {
     // http4k
-    implementation(platform("org.http4k:http4k-bom:6.26.0.0"))
+    implementation(platform("org.http4k:http4k-bom:6.33.0.0"))
     implementation("org.http4k:http4k-core")
     implementation("org.http4k:http4k-server-netty")
     implementation("org.http4k:http4k-serverless-lambda")
